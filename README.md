@@ -1,4 +1,4 @@
-# Olá! 👋 Sou o Arieê.
+# Olá! 👋 Sou o Ariel.
 
 ### Engenheiro de Software focado em Descomplicar Operações ⚙️
 
@@ -22,13 +22,13 @@ Como um entusiasta da tecnologia que conecta os pontos de um negócio, meu foco 
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-E94333?style=for-the-badge&logo=ubuntu&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 
-- **📚 Explorando agora:** Laravel, Metabase e AI Agents.
+- **📚 Explorando agora:** AI Agents, Python, Metabase.
 
 ---
 
 ## 📫 Vamos nos conectar?
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ariee-kaneni/)
-[![E-mail](https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ariee@exemplo.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/arieldouglasgoncalves/)
+[![E-mail](https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:arieldouglasgoncalves@gmail.com/)
 
 > *"Sempre buscando novas formas de agregar valor, conectando sistemas e pessoas de forma inteligente."*
